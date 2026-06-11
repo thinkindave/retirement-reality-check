@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --font-family-sans: 'Inter', system-ui, -apple-system, sans-serif;
+
+  --color-body:     #0B0F19;
+  --color-surface:  #111827;
+  --color-elevated: #1F2937;
+  --color-ink:      #F9FAFB;
+  --color-soft:     #9CA3AF;
+  --color-dim:      #6B7280;
+  --color-accent:   #10B981;
+  --color-line:     #374151;
+  --color-danger:   #EF4444;
+  --color-warn:     #F59E0B;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #0B0F19;
+  color: #F9FAFB;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+/* Remove number input spinners */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type="number"] { -moz-appearance: textfield; }
+
+/* Range slider accent */
+input[type="range"] { accent-color: #10B981; }
